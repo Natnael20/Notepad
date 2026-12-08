@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+html, body {
+    scroll-behavior: smooth;
+    padding: 10px;
+}
+
+:root {
+    --primary: #90e7fa;
+    --black: #000;
+    --white: #fff;
+}
+
+.logo {
+    color: var(--primary);
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10%;
+    width: 80%;
+    margin: 5% auto;
+}
+
+main > div {
+    width: 100%;
+    padding: 20px;
+}
+
+.left-content p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.left-content h1 {
+    font-size: 6rem;
+}
+
+.left-content a {
+    text-decoration: none;
+    font-size: large;
+    border: 1px solid var(--primary);
+    border-radius: 50px;
+    margin-top: 20%;
+    padding: 10px 30px; 
+}
+
+.left-content a:hover {
+    color: var(--black);
+    background: var(--primary);
+}
+
+.left-content h1 span {
+    color: var(--primary)
+}
+
+.OS-availability {
+    padding: 20px ;
+}
+
+.os-logos {
+    margin: 5%;
+    display: flex;
+    justify-content: space-around;
+}
+
+svg {
+    width: 30px;
+    height: 30px;
+}
+
+.notebook {
+    position: relative;
+}
+
+.notebook-wrapper {
+    background: var(--white);
+    height: 100vh;
+    width: 100%;
+    border-radius: 5%;
+    position: relative;
+    border: 7px solid #28616b;
+    border-top: 15px solid #8cc4c9;
+    box-shadow: 0 0 0 3px #153d46;
+}
+
+.top-hanger {
+    position: relative;
+}
+
+
+.spirals {
+    position: absolute;
+    background: transparent;
+    top: -65px;
+    left: 15px;
+    right: 15px;
+    height: 85px;
+    display: flex;
+    justify-content: space-evenly;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.ring {
+    position: relative;
+    top: 15px;
+    width: 13px;
+    height: 72px;
+    border: 4px solid #777;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    background: transparent;
+    box-shadow: 2px 0 2px rgba(0,0,0,0.3);
+}
+
+.ring::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: -4px;
+    width: 12px;
+    height: 15px;
+    background: #777;
+    border-radius: 50%;
+    box-shadow: inset 1px 1px 3px #333;
+}
+
+/* Paper */
+.paper {
+    position: absolute;
+    inset: 5px 0 0;
+    display: flex;
+    background: var(--white);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Editable text */
+.editable-text {
+    width: 85%;
+    text-align: center;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 32px;
+    color: #000;
+    background: var(--white);
+    outline: none;
+    cursor: text;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}

@@ -1,15 +1,21 @@
 {
   "name": "my-electron-app",
   "version": "1.0.0",
-  "description": "",
+  "description": "My Notepad App",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dist": "electron-builder --win --x64"
   },
-  "author": "",
+  "build": {
+    "appId": "com.natnael20.notepad",
+    "productName": "MyNotepad",
+    "win": { "target": "nsis" }
+  },
+  "author": "Your Name",
   "license": "ISC",
   "devDependencies": {
-    "electron": "^45.6.1"
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
   }
 }

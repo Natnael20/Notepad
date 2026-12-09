@@ -1,0 +1,164 @@
+/* ──────────────────────────────────────────────────────
+   TOOLBAR
+   ────────────────────────────────────────────────────── */
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2px;
+    width: 100%;
+    padding: 10px 16px;
+    background: #1a1a1a;
+    border-bottom: 1px solid #333;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+.toolbar button {
+    background: transparent;
+    border: none;
+    color: #e0e0e0;
+    font-size: 15px;
+    font-family: inherit;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    line-height: 1;
+    min-width: 32px;
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .12s ease, color .12s ease;
+}
+
+.toolbar button:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.toolbar button:active {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+.toolbar select {
+    background: transparent;
+    border: 1px solid #444;
+    color: #e0e0e0;
+    font-size: 13px;
+    font-family: inherit;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 2px;
+}
+
+.toolbar select:hover {
+    border-color: #666;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.toolbar select option {
+    background: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.toolbar .separator {
+    width: 1px;
+    height: 22px;
+    background: #444;
+    margin: 0 6px;
+}
+
+/* ──────────────────────────────────────────────────────
+   WRITING CANVAS
+   ────────────────────────────────────────────────────── */
+
+.notepad-canvas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: transparent;
+    width: auto;
+    padding: 0;
+    margin: 0;
+}
+
+/* The actual editable paper */
+.writing-canvas {
+    max-height: auto;
+    min-height: 100vh;
+    background-color: inherit;
+    padding: 60px 80px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--white);
+    border-top: 1px solid var(--white);
+    border-left: 1px solid var(--white);
+    border-right: 1px solid var(--white);
+    border-radius: 0;
+    outline: none;
+}
+
+/* Typography inside the editor */
+.writing-canvas p {
+    margin-top: 0;
+    margin-bottom: 1em;
+}
+
+.writing-canvas blockquote {
+    border-left: 4px solid #c0232c;
+    margin: 0 0 1em 0;
+    padding-left: 15px;
+    color: #555;
+    font-style: italic;
+}
+
+.writing-canvas pre {
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+.writing-canvas ul, 
+.writing-canvas ol {
+    margin-top: 0;
+    margin-bottom: 1em;
+    padding-left: 20px;
+}
+
+.writing-canvas img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.writing-canvas hr {
+    border: 0;
+    border-bottom: 2px solid #ccc;
+    margin: 20px 0;
+}
+
+/* Scrollbar styling for the canvas */
+.writing-canvas::-webkit-scrollbar {
+    width: 8px;
+}
+.writing-canvas::-webkit-scrollbar-track {
+    background: transparent;
+}
+.writing-canvas::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .writing-canvas {
+        padding: 30px 20px;
+    }
+}

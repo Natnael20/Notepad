@@ -4,11 +4,78 @@
     <meta charset="UTF-8">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
     <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+    <link rel="stylesheet" href="assets/CSS/notepad.css">
     <link rel="stylesheet" href="assets/CSS/style.css">
-    <title>notepad</title>
+    <title>Notepad</title>
 </head>
 <body>
-    <p>hello world</p>
-    <a href="index.html">Home</a>
+    <!-- RICH TEXT TOOLBAR -->
+    <div class="toolbar" id="toolbar">
+        <!-- Formatting -->
+        <button data-command="bold" title="Bold"><b>B</b></button>
+        <button data-command="italic" title="Italic"><i>I</i></button>
+        <button data-command="underline" title="Underline"><u>U</u></button>
+        <button data-command="strikeThrough" title="Strikethrough"><s>S</s></button>
+        
+        <div class="separator"></div>
+        
+        <!-- Quotes & Code -->
+        <button data-command="formatBlock" data-value="blockquote" title="Quote">&rdquo;</button>
+        <button data-command="formatBlock" data-value="pre" title="Code">&lt;/&gt;</button>
+        
+        <div class="separator"></div>
+        
+        <!-- Lists -->
+        <button data-command="insertUnorderedList" title="Bullet List">&#9776;</button>
+        <button data-command="insertOrderedList" title="Numbered List">1.</button>
+        
+        <div class="separator"></div>
+        
+        <!-- Alignment -->
+        <button data-command="justifyLeft" title="Align Left">&#8676;</button>
+        <button data-command="justifyCenter" title="Align Center">&#8677;</button>
+        <button data-command="justifyRight" title="Align Right">&#8677;</button>
+        
+        <div class="separator"></div>
+        
+        <!-- Links & Media -->
+        <button data-command="createLink" title="Insert Link">&#128279;</button>
+        <button data-command="insertImage" title="Insert Image">&#128247;</button>
+        <button data-command="insertHorizontalRule" title="Horizontal Rule">&mdash;</button>
+        
+        <div class="separator"></div>
+        
+        <!-- Fonts & Sizes -->
+        <select id="fontName">
+            <option value="system-ui, sans-serif">Sans Serif</option>
+            <option value="'Comic Sans MS', 'Segoe Print', cursive">Comic / Hand</option>
+            <option value="Georgia, serif">Serif</option>
+            <option value="monospace">Monospace</option>
+        </select>
+        
+        <select id="fontSize">
+            <option value="2">Small</option>
+            <option value="3" selected>Normal</option>
+            <option value="5">Large</option>
+            <option value="7">Huge</option>
+        </select>
+        
+        <div class="separator"></div>
+        
+        <!-- Color & Sub/Sup -->
+        <button data-command="foreColor" data-value="#c0232c" title="Color">A</button>
+        <button data-command="hiliteColor" data-value="yellow" title="Highlight">&#9998;</button>
+        <button data-command="subscript" title="Subscript">x<sub>2</sub></button>
+        <button data-command="superscript" title="Superscript">x<sup>2</sup></button>
+        <button data-command="insertHTML" data-value="&Sigma;" title="Math">&Sigma;</button>
+    </div>
+
+    <main class="notepad-canvas">
+        <!-- THE WRITING CANVAS -->
+        <div id="editor" class="writing-canvas" contenteditable="true" spellcheck="false">
+        </div>
+    </main>
+
+    <script src="notepad.js"></script>
 </body>
 </html>
